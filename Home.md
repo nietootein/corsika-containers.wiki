@@ -4,4 +4,4 @@
 
 * Tar image for sharing without registry:
 
-`>docker save my_image > my_image.tar` 
+`$ docker save my_image > my_image.tar` 
