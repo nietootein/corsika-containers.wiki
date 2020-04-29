@@ -13,6 +13,7 @@
 * Transferring files between host and container:
 
 `$ docker cp foo.txt mycontainer:/foo.txt`
+
 `$ docker cp mycontainer:/foo.txt foo.txt`
 
 * Tar image for sharing without registry:
