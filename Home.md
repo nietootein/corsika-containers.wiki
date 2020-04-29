@@ -10,6 +10,11 @@
 
 `$ docker run -it --name handle_name your_tag:your_version`
 
+* Transferring files between host and container:
+
+`$ docker cp foo.txt mycontainer:/foo.txt`
+`$ docker cp mycontainer:/foo.txt foo.txt`
+
 * Tar image for sharing without registry:
 
 `$ docker save my_image > my_image.tar` 
