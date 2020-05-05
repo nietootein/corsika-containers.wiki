@@ -28,4 +28,4 @@
 
 * Run image in interactive mode (w/ write permissions)
 
-`$ singularity shell --writable <your_image_name>`
+`$ sudo singularity shell --writable <your_image_name>`
