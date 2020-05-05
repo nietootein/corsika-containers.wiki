@@ -23,7 +23,9 @@
 ## Incomplete Singularity cheatsheet
 
 * Build image for later interactive use (enabling write permissions)
+
 `$ sudo singularity build --sandbox <your_image_name> <your_singularity_recipe>`
 
 * Run image in interactive mode (w/ write permissions)
+
 `$ singularity shell --writable <your_image_name>`
